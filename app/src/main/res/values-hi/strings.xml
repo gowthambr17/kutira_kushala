@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">कुटिर-कुशला</string>
+    <string name="app_tagline">स्व-रोजगार निर्माताओं के लिए माइक्रो-फैक्टरी शोकेस</string>
+    <string name="action_continue">जारी रखें</string>
+    <string name="action_save">सहेजें</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_sign_out">साइन आउट</string>
+    <string name="action_search">खोजें</string>
+    <string name="action_refresh">रीफ्रेश</string>
+    <string name="action_submit_inquiry">पूछताछ भेजें</string>
+    <string name="action_add_product">उत्पाद जोड़ें</string>
+    <string name="action_update_capacity">क्षमता अपडेट करें</string>
+    <string name="role_entrepreneur">उद्यमी</string>
+    <string name="role_buyer">खरीदार</string>
+    <string name="role_admin">एडमिन</string>
+    <string name="language_english">अंग्रेज़ी</string>
+    <string name="language_hindi">हिंदी</string>
+    <string name="language_kannada">कन्नड़</string>
+    <string name="favorites_title">सहेजे गए व्यवसाय</string>
+    <string name="settings_title">सेटिंग्स और भाषा</string>
+    <string name="profile_title">व्यवसाय प्रोफ़ाइल</string>
+    <string name="catalog_title">उत्पाद कैटलॉग</string>
+    <string name="capacity_title">क्षमता मीटर</string>
+    <string name="inquiry_title">थोक पूछताछ</string>
+    <string name="moderation_title">मॉडरेशन कतार</string>
+    <string name="auth_title">अपने व्यवसाय को लॉन्च करें या बड़े पैमाने पर स्रोत करें</string>
+    <string name="auth_subtitle">फोन या ईमेल से साइन इन करें और सही भूमिका के साथ आगे बढ़ें।</string>
+    <string name="offline_label">ऑफलाइन-सुरक्षित मोड</string>
+    <string name="stale_data_label">आखिरी सिंक किए गए मार्केटप्लेस डेटा को दिखाया जा रहा है</string>
+    <string name="support_label">सहायता</string>
+</resources>

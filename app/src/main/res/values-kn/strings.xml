@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">ಕುಟೀರ-ಕುಶಲ</string>
+    <string name="app_tagline">ಸ್ವಯಂ ಉದ್ಯೋಗ ನಿರ್ಮಾಪಕರಿಗಾಗಿ ಮೈಕ್ರೋ-ಫ್ಯಾಕ್ಟರಿ ಪ್ರದರ್ಶನ</string>
+    <string name="action_continue">ಮುಂದುವರಿಸಿ</string>
+    <string name="action_save">ಉಳಿಸಿ</string>
+    <string name="action_cancel">ರದ್ದುಮಾಡಿ</string>
+    <string name="action_sign_out">ಸೈನ್ ಔಟ್</string>
+    <string name="action_search">ಹುಡುಕಿ</string>
+    <string name="action_refresh">ರಿಫ್ರೆಶ್</string>
+    <string name="action_submit_inquiry">ವಿಚಾರಣೆ ಕಳುಹಿಸಿ</string>
+    <string name="action_add_product">ಉತ್ಪನ್ನ ಸೇರಿಸಿ</string>
+    <string name="action_update_capacity">ಸಾಮರ್ಥ್ಯ ನವೀಕರಿಸಿ</string>
+    <string name="role_entrepreneur">ಉದ್ಯಮಿ</string>
+    <string name="role_buyer">ಖರೀದಿದಾರ</string>
+    <string name="role_admin">ನಿರ್ವಾಹಕ</string>
+    <string name="language_english">ಇಂಗ್ಲಿಷ್</string>
+    <string name="language_hindi">ಹಿಂದಿ</string>
+    <string name="language_kannada">ಕನ್ನಡ</string>
+    <string name="favorites_title">ಉಳಿಸಿದ ವ್ಯವಹಾರಗಳು</string>
+    <string name="settings_title">ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಭಾಷೆ</string>
+    <string name="profile_title">ವ್ಯವಹಾರ ಪ್ರೊಫೈಲ್</string>
+    <string name="catalog_title">ಉತ್ಪನ್ನ ಪಟ್ಟಿ</string>
+    <string name="capacity_title">ಸಾಮರ್ಥ್ಯ ಮೀಟರ್</string>
+    <string name="inquiry_title">ಹೊಲಸೆಲ್ ವಿಚಾರಣೆ</string>
+    <string name="moderation_title">ಮೋದರೇಷನ್ ಸಾಲು</string>
+    <string name="auth_title">ನಿಮ್ಮ ವ್ಯವಹಾರವನ್ನು ಆರಂಭಿಸಿ ಅಥವಾ ದೊಡ್ಡ ಪ್ರಮಾಣದಲ್ಲಿ ಮೂಲಗಳನ್ನು ಪಡೆಯಿರಿ</string>
+    <string name="auth_subtitle">ಫೋನ್ ಅಥವಾ ಇಮೇಲ್ ಮೂಲಕ ಸೈನ್ ಇನ್ ಮಾಡಿ ಮತ್ತು ಸರಿಯಾದ ಪಾತ್ರದೊಂದಿಗೆ ಮುಂದುವರಿಯಿರಿ.</string>
+    <string name="offline_label">ಆಫ್‌ಲೈನ್ ಸುರಕ್ಷಿತ ಮೋಡ್</string>
+    <string name="stale_data_label">ಕೊನೆಯ ಸಿಂಕ್ ಮಾಡಲಾದ ಮಾರುಕಟ್ಟೆ ಡೇಟಾವನ್ನು ತೋರಿಸಲಾಗುತ್ತಿದೆ</string>
+    <string name="support_label">ಬೆಂಬಲ</string>
+</resources>
